@@ -1,0 +1,4 @@
+img.cursor-zoom-in,
+img.cursor-zoom-out {
+  cursor: grab !important;
+}

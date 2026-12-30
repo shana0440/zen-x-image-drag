@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "X Image Drag",
+  "version": "1.0.0",
+  "description": "Stops X's photo viewer from zooming images and lets you drag them out.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "x-image-drag@kwguo",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://x.com/*", "*://twitter.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
