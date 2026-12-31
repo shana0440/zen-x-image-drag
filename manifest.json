@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "X Image Drag",
-  "version": "1.1.0",
-  "description": "Lets you drag images and videos out of X, and stops the photo viewer from zooming.",
+  "version": "1.2.0",
+  "description": "Lets you drag images and videos out of X, stops the photo viewer from zooming, and flips images with the tilt wheel.",
   "browser_specific_settings": {
     "gecko": {
       "id": "x-image-drag@kwguo",
